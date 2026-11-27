@@ -38,12 +38,14 @@ Codex, Claude Code and Antigravity become animated companions above your keyboar
   <img src="assets/touchbar-gameplay.gif" width="100%" alt="Touch Bar Playground: a native co-op bug fight with example model labels, action-triggered moves, a party victory, animated sports scoreboard and next wave. Synthetic example data; combat time is compressed." />
 </a>
 
-[Explore the game code ↗](https://github.com/RaymanMoha/touchbar-playground) &nbsp; · &nbsp; [Merged game update · PR #2 ↗](https://github.com/RaymanMoha/touchbar-playground/pull/2)
+[Download the Mac app ↗](https://github.com/RaymanMoha/touchbar-playground/releases/latest) &nbsp; · &nbsp; [Explore the game code ↗](https://github.com/RaymanMoha/touchbar-playground)
 
 <details>
 <summary><b>Try the game update on your Mac</b></summary>
 
-The latest game is available on `main`. Clone and install it:
+**No build needed:** [Download the latest Mac app](https://github.com/RaymanMoha/touchbar-playground/releases/latest), open the DMG and drag the app to Applications. The download supports Apple Silicon and macOS 13+. First-open approval instructions and optional tool connections are explained on the release page.
+
+Prefer building from source? The latest game is on `main`:
 
 ```sh
 git clone https://github.com/RaymanMoha/touchbar-playground.git
