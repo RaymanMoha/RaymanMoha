@@ -1,12 +1,6 @@
-<p align="center">
-  <a href="https://www.mohagraphics.tech/">
-    <img src="assets/site-astronaut.gif" width="250" alt="The orange astronaut from Moha’s portfolio, floating in space." />
-  </a>
-</p>
-
-<p align="center"><sub>KARIBU. I’M MOHA. · NAIROBI, KENYA 🇰🇪</sub></p>
-<h1 align="center">Serious craft. A playful mind.</h1>
-<p align="center">Frontend · Mobile · Creative development</p>
+<a href="https://www.mohagraphics.tech/">
+  <img src="assets/profile-banner.gif" width="1200" alt="Moha’s creative playground. Serious craft. A playful mind. Frontend, mobile and creative development from Nairobi, Kenya. The original orange astronaut from my site floats beside the text, with gently moving clouds behind it." />
+</a>
 
 <p align="center">
   <a href="https://www.mohagraphics.tech/">Explore my work ↗</a> &nbsp; · &nbsp;
@@ -75,4 +69,4 @@ Building a product, improving a mobile experience, or looking for a developer wi
 
 **[Email Moha ↗](mailto:abdulmoharayman@gmail.com)** &nbsp; / &nbsp; [Portfolio ↗](https://www.mohagraphics.tech/) &nbsp; / &nbsp; [CV ↗](https://www.mohagraphics.tech/files/cv.pdf)
 
-<sub>Built with curiosity in Nairobi. A little playful. Always considered. · [How this profile is made](DESIGN.md)</sub>
+<sub>Built with curiosity in Nairobi. A little playful. Always considered. · [Still banner](assets/profile-banner.png) · [How this profile is made](DESIGN.md)</sub>
