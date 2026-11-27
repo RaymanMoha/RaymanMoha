@@ -30,15 +30,30 @@ Some work lives in private repositories. These public case studies show the prod
 
 ### 02 / The playground is open.
 
-**Touch Bar Playground** — What if your AI coding tools had somewhere to play?
+**Touch Bar Playground** — Your AI coding tools. A tiny co-op party.
 
-Animated companions for Codex, Claude Code and Antigravity, right above your keyboard. Live model labels, action states, idle wandering and a native macOS preview. Built with Swift and AppKit.
+Codex, Claude Code and Antigravity become animated companions above your keyboard. Their reported models and actions stay attached as they roam; work powers their energy, shields and special moves. Fight a shared bug boss, then celebrate with an animated sports scoreboard before the next wave. **Built with Swift and AppKit.**
 
-<a href="https://github.com/RaymanMoha/touchbar-playground">
-  <img src="assets/touchbar-demo.gif" width="100%" alt="Touch Bar Playground demo: animated coding companions with example reading, testing, completion and idle states. Synthetic demonstration data." />
+<a href="https://github.com/RaymanMoha/touchbar-playground/pull/2">
+  <img src="assets/touchbar-gameplay.gif" width="100%" alt="Touch Bar Playground: a native co-op bug fight with example model labels, action-triggered moves, a party victory, animated sports scoreboard and next wave. Synthetic example data; combat time is compressed." />
 </a>
 
-[Explore the code ↗](https://github.com/RaymanMoha/touchbar-playground) &nbsp; · &nbsp; [Clone and try it ↗](https://github.com/RaymanMoha/touchbar-playground#readme)
+[Explore the game code ↗](https://github.com/RaymanMoha/touchbar-playground/tree/feature/companion-arena) &nbsp; · &nbsp; [Game update · PR #2 ↗](https://github.com/RaymanMoha/touchbar-playground/pull/2)
+
+<details>
+<summary><b>Try the game update on your Mac</b></summary>
+
+The game update is in the open PR; use its branch to try it:
+
+```sh
+git clone --branch feature/companion-arena https://github.com/RaymanMoha/touchbar-playground.git
+cd touchbar-playground
+./install.sh
+```
+
+Requires an Apple Silicon Mac, macOS 13+, Xcode command-line tools and Python 3. The desktop preview works without Touch Bar hardware. [Setup and controls ↗](https://github.com/RaymanMoha/touchbar-playground/blob/feature/companion-arena/docs/BATTLE.md)
+
+</details>
 
 | Also on the workbench | What’s inside |
 | :--- | :--- |
