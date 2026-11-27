@@ -38,20 +38,20 @@ Codex, Claude Code and Antigravity become animated companions above your keyboar
   <img src="assets/touchbar-gameplay.gif" width="100%" alt="Touch Bar Playground: a native co-op bug fight with example model labels, action-triggered moves, a party victory, animated sports scoreboard and next wave. Synthetic example data; combat time is compressed." />
 </a>
 
-[Explore the game code ↗](https://github.com/RaymanMoha/touchbar-playground/tree/feature/companion-arena) &nbsp; · &nbsp; [Game update · PR #2 ↗](https://github.com/RaymanMoha/touchbar-playground/pull/2)
+[Explore the game code ↗](https://github.com/RaymanMoha/touchbar-playground) &nbsp; · &nbsp; [Merged game update · PR #2 ↗](https://github.com/RaymanMoha/touchbar-playground/pull/2)
 
 <details>
 <summary><b>Try the game update on your Mac</b></summary>
 
-The game update is in the open PR; use its branch to try it:
+The latest game is available on `main`. Clone and install it:
 
 ```sh
-git clone --branch feature/companion-arena https://github.com/RaymanMoha/touchbar-playground.git
+git clone https://github.com/RaymanMoha/touchbar-playground.git
 cd touchbar-playground
 ./install.sh
 ```
 
-Requires an Apple Silicon Mac, macOS 13+, Xcode command-line tools and Python 3. The desktop preview works without Touch Bar hardware. [Setup and controls ↗](https://github.com/RaymanMoha/touchbar-playground/blob/feature/companion-arena/docs/BATTLE.md)
+Requires an Apple Silicon Mac, macOS 13+, Xcode command-line tools and Python 3. The desktop preview works without Touch Bar hardware. [Setup and controls ↗](https://github.com/RaymanMoha/touchbar-playground/blob/main/docs/BATTLE.md)
 
 </details>
 
